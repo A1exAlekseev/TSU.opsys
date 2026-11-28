@@ -5,6 +5,7 @@
 #include <arpa/inet.h>
 #include <sys/socket.h>
 #include <netinet/in.h>
+#include <cerrno>
 
 volatile sig_atomic_t got_sighup = 0;
 
@@ -111,6 +112,8 @@ int main() {
             }
         }
     }
+
+    sigprocmask(SIG_SETMASK, &old_mask, nullptr);
 
     if (client_fd != -1) close(client_fd);
     close(server_fd);
