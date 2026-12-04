@@ -1,0 +1,1 @@
+savedcmd_tsulab.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/weesk/WSL2-Linux-Kernel/scripts/module.lds -o tsulab.ko tsulab.o tsulab.mod.o .module-common.o
