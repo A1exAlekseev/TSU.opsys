@@ -1,4 +1,4 @@
-obj-m += lab4.с
+obj-m += lab4.o
 
 PWD := $(CURDIR)
 
